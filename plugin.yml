@@ -1,0 +1,26 @@
+name: FlaronAuth
+version: 0.1.0
+main: xyz.flaron.auth.FlaronAuth
+api-version: '1.21.11'
+author: FlaronMC
+description: Authentication and account migration plugin for FlaronMC.
+softdepend: [floodgate, Geyser-Spigot]
+commands:
+  register:
+    description: Register an account
+    usage: /register <password> <repeat password>
+    aliases: [reg]
+  login:
+    description: Login to your account
+    usage: /login <password>
+    aliases: [l]
+  password:
+    description: Change your account password
+    usage: /password changed <old password> <new password>
+  flaronauth:
+    description: FlaronAuth administration
+    usage: /flaronauth reload|import <file>
+    aliases: [fa]
+permissions:
+  flaronauth.admin:
+    default: op

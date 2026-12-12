@@ -1,0 +1,49 @@
+# FlaronAuth - first test build
+settings:
+  # Use the same names exactly as the old authentication plugin's server setup.
+  min-password-length: 3
+  max-ip-registrations: 50
+  login-timeout-seconds: 60
+  attempts-before-ip-ban: 6
+  first-ban-minutes: 5
+  repeat-ban-minutes: 30
+  repeat-ban-window-minutes: 30
+  remember-login-minutes: 5
+  hide-unauthenticated-players: true
+  freeze-unauthenticated-players: true
+  allow-bedrock-bypass: true
+  # Premium auto-login is deliberately OFF until a secure Microsoft/Minecraft ownership
+  # verification flow is configured. Never trust a username alone on online-mode=false.
+  premium-auto-login: false
+locations:
+  auth:
+    world: void
+    x: -11.588
+    y: 52.0
+    z: -76.395
+    yaw: 0.0
+    pitch: 0.0
+  new-player-spawn:
+    world: world
+    x: 6.332
+    y: 66.0
+    z: -27.394
+    yaw: 0.0
+    pitch: 0.0
+messages:
+  register: '&cPlease register to this account to play. &b/register <password> <repeat password>'
+  login: '&cPlease login to this account to play. &b/login <password>'
+  registered: '&aRegistration successful! Welcome to FlaronMC.'
+  logged-in: '&aLogin successful! Welcome back.'
+  wrong-password: '&cIncorrect password. Attempts remaining: &e%remaining%'
+  already-registered: '&cThis account is already registered.'
+  not-registered: '&cThis account is not registered. Use /register.'
+  password-mismatch: '&cThe passwords do not match.'
+  password-short: '&cPassword must contain more than %min% characters.'
+  password-changed: '&aYour password has been changed.'
+  timeout: '&cYou took too long to authenticate.'
+  name-case: '&cThis username is already registered as &e%name%&c. Use the exact capitalization.'
+  duplicate-online: '&cThis username is already online with different capitalization.'
+  ip-limit: '&cThis IP has reached the account registration limit.'
+  banned: '&cYour IP is temporarily blocked. Try again in %seconds% seconds.'
+  bedrock: '&aBedrock player recognized. Authentication bypass enabled.'
